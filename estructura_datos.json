@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "correo": "juan@email.com",
+      "rol": "cliente"
+    }
+  ],
+  "productos": [
+    {
+      "id": 101,
+      "nombre": "Laptop",
+      "precio": 1200.00,
+      "disponible": true,
+      "categoria": "tecnologia"
+    }
+  ]
+}
